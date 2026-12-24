@@ -3,8 +3,8 @@ export default {
   dataSection: 'Portal services',
   serviceUrl: 'Feature service URLs',
   serviceHint: 'One service with all layers or six separate ones, one URL per line. Layers needed: sites, scenes, planes, shapes, zones, monitoring. Example: https://host/server/rest/services/Hosted/sites/FeatureServer',
-  tilesUrl: 'Tile services folder (optional)',
-  tilesHint: 'Leave empty if the tile services are in the same folder as the feature services.',
+  tilesUrl: 'Imagery services (optional)',
+  tilesHint: 'Imagery service URLs, one per line. The scene is recognised by the service name: place and date, for example Bagram_2017_02_25. You can also give the folder with the im_… services; otherwise they are looked up next to the feature services.',
   satelliteUrl: 'Online satellite basemap (optional)',
   satelliteHint: 'Clear this field if the network has no internet access.',
   langSection: 'Language',
@@ -13,6 +13,8 @@ export default {
   checking: 'Checking…',
   found: 'found',
   missing: 'not found',
+  noCache: 'no cache, opens slowly',
+  noScene: 'cannot tell which scene this is: add the place and date to the name',
   canEdit: 'editing is on',
   cantEdit: 'editing is off: enable updates in the layer settings'
 }
