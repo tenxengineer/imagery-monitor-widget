@@ -1,0 +1,27 @@
+{
+  "name": "imagery-monitor",
+  "label": "Imagery Monitor",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.18.0",
+  "author": "Uzspace",
+  "description": "Satellite imagery archive, object analysis, border monitoring, documents and tables on portal services.",
+  "copyright": "",
+  "license": "",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "properties": {
+    "hasSettingPage": true,
+    "supportAutoSize": false,
+    "notShareDynamicModules": true
+  },
+  "translatedLocales": [
+    "en",
+    "ru"
+  ],
+  "defaultSize": {
+    "width": 1280,
+    "height": 800
+  }
+}

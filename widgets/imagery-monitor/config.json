@@ -1,0 +1,6 @@
+{
+  "serviceUrl": "",
+  "tilesUrl": "",
+  "satelliteUrl": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "defaultLang": "uz"
+}
